@@ -1,24 +1,32 @@
 /*
- * Author : Protic Prappo Durjoy
- * Date :
+ * Author  : Protic Prappo Durjoy
+ * Platform: Codeforces
+ * Problem : 
+ * Date    :
  */
+
 #include <bits/stdc++.h>
 #define endl "\n"
 #define yes cout << "YES\n"
 #define no cout << "NO\n"
 #define ft float
 #define du double
-#define ll long long
 #define ull unsigned long long
+#define ll long long
+const ll INF = 1e9 + 7;
+const ll mod = 998244353;
 using namespace std;
-const int N = 1e5 + 10;
-int main() {
+
+int main()
+{
     ios_base::sync_with_stdio(false);
     cin.tie(NULL);
     cout.tie(NULL);
-    cout << INT_MAX << endl;
-    int a = (1LL << 31) - 1;
-    cout << a << endl;
-    unsigned int b = (1LL << 32) - 1;
-    cout << b << endl;
+
+    ll t,i;
+    cin >> t;
+    while (t--)
+    {     
+        
+    }
 }
